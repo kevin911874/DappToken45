@@ -1,0 +1,17 @@
+{
+    "name": "dapptoken45-sale",
+    "version": "1.0.0",
+    "description": "DappToken45 Sale for Udemy Course",
+    "main": "truffle-config.js",
+    "directories": {
+        "test": "test"
+    },
+    "scripts": {
+        "dev": "lite-server"
+    },
+    "author": "Kevin Mayani",
+    "license": "ISC",
+    "devDependencies": {
+        "lite-server": "^2.3.0"
+    }
+}
